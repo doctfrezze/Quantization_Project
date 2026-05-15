@@ -1,0 +1,26 @@
+{
+  "X_train_shape": [
+    41,
+    100,
+    1000
+  ],
+  "X_test_shape": [
+    42,
+    100,
+    1000
+  ],
+  "y_train_shape": [
+    41
+  ],
+  "y_test_shape": [
+    42
+  ],
+  "num_train_cells": 41,
+  "num_test_cells": 42,
+  "feature_dtype": "float32",
+  "label_dtype": "float32",
+  "X_csv_shape_flattened": [
+    41,
+    100000
+  ]
+}

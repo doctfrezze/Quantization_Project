@@ -1,0 +1,9 @@
+{
+  "pipeline": [
+    "log",
+    "zscore"
+  ],
+  "mean_log": 6.433353424072266,
+  "std_log": 0.3766595721244812,
+  "epsilon": 1e-08
+}

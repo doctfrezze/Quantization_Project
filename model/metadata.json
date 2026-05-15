@@ -1,0 +1,12 @@
+{
+  "dataset": "MATR1",
+  "split": "primary",
+  "train_cells": 41,
+  "test_cells": 42,
+  "best_test_rmse": 86.68370819091797,
+  "input_shape": [
+    100,
+    1000
+  ],
+  "num_features": 100000
+}
